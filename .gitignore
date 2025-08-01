@@ -1,0 +1,43 @@
+# Binaries
+tmuxviewer
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# Dependency directories
+vendor/
+
+# Build output
+/tmuxviewer
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# WASM build artifacts
+static/main.wasm
+static/wasm_exec.js
+
+# Temporary files
+*.tmp
+*.temp
